@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Video Editing Packages & Prices — KASTUDIOPRODUCTION</title>
+<meta name="description" content="Video editing packages from RM100: montage, wedding, corporate, presentation, gimmick, documentary and AI animation. Pick a package, see your price instantly and order on WhatsApp.">
+<meta name="theme-color" content="#161616">
+<meta property="og:title" content="Video editing packages — KASTUDIOPRODUCTION">
+<meta property="og:description" content="Build your quote in a minute. Basic, Standard and Premium packages with clear revision rounds.">
+<meta property="og:image" content="assets/reel/merdeka.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pricing.css">
+</head>
+<body class="pricing-page no-intro">
+
+<header class="nav solid">
+  <a class="brand" href="index.html" aria-label="KASTUDIOPRODUCTION home"><img src="assets/logo-192.png" alt="" width="40" height="40"><span>KASTUDIO<small>PRODUCTION</small></span></a>
+  <nav id="menu" aria-label="Main">
+    <a href="index.html#reel">Video</a><a href="index.html#design">Design</a><a href="pricing.html" aria-current="page">Pricing</a><a href="index.html#lab">3D Lab</a><a href="index.html#order">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#builder">Build my quote</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+  <section class="p-hero">
+    <p class="tag"><span>₊</span> Video editing packages</p>
+    <h1>Pick a package.<br><span>See your price now.</span></h1>
+    <p class="p-lead">No waiting for a quote. Choose your video type, package and length, and you'll see the price straight away. That price is what you pay as long as your files match what you picked.</p>
+    <div class="p-hero-meta">
+      <span class="slot-pill" id="slotPill"><i></i><b>Slots open this week</b></span>
+      <span>From <b>RM100</b> · 50% deposit to start · watermarked draft first</span>
+    </div>
+  </section>
+
+  <!-- QUOTE BUILDER -->
+  <section id="builder" class="builder">
+    <div class="steps-col">
+
+      <div class="step" id="step1">
+        <div class="step-head"><b>1</b><div><h2>What kind of video?</h2><p>Tap the closest match. You can name the exact type next.</p></div></div>
+        <div class="groups" id="groups" role="radiogroup" aria-label="Video type"></div>
+        <div class="types" id="types" role="radiogroup" aria-label="Exact type" hidden></div>
+      </div>
+
+      <div class="step is-locked" id="step2">
+        <div class="step-head"><b>2</b><div><h2>Choose your package</h2><p>Higher packages get more revision rounds and faster delivery.</p></div></div>
+        <div class="tiers" id="tiers" role="radiogroup" aria-label="Package"></div>
+      </div>
+
+      <div class="step is-locked" id="step3">
+        <div class="step-head"><b>3</b><div><h2>How long, and how much material?</h2><p id="step3hint">Your package already includes a set length and amount of material.</p></div></div>
+        <div class="sizers" id="sizers"></div>
+      </div>
+
+      <div class="step is-locked" id="step4">
+        <div class="step-head"><b>4</b><div><h2>Extras <small>(optional)</small></h2><p>Add only what you need.</p></div></div>
+        <div class="addons" id="addons"></div>
+        <label class="rush" id="rushRow"><input type="checkbox" id="rush"><span><b>Rush delivery</b> +<em id="rushPct">50</em>% · we start right away and deliver faster</span></label>
+        <div class="qty-row">
+          <span><b>How many videos like this?</b><small>3 or more in one order get <em id="bundlePct">10</em>% off</small></span>
+          <div class="stepper" data-key="videos"><button type="button" aria-label="Fewer videos">−</button><output>1</output><button type="button" aria-label="More videos">+</button></div>
+        </div>
+      </div>
+
+      <div class="step" id="step5">
+        <div class="step-head"><b>5</b><div><h2>Your details <small>(optional)</small></h2><p>Helps us reply faster on WhatsApp.</p></div></div>
+        <div class="fields">
+          <label class="field"><span>Name</span><input id="fName" autocomplete="name" placeholder="e.g. Aisyah"></label>
+          <label class="field"><span>Deadline</span><input id="fWhen" placeholder="e.g. 20 December"></label>
+          <label class="field field--wide"><span>Anything else?</span><textarea id="fNote" rows="2" placeholder="e.g. song we like, event name, links to your files"></textarea></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <aside class="summary" id="summary" aria-live="polite">
+      <div class="sum-card">
+        <p class="sum-label">Your estimate</p>
+        <p class="sum-total"><span>RM</span><b id="sumTotal">—</b></p>
+        <p class="sum-sub" id="sumSub">Pick a video type to start.</p>
+        <ul class="sum-lines" id="sumLines"></ul>
+        <div class="sum-dep" id="sumDep" hidden><span>Deposit to start (50%)</span><b></b></div>
+        <button class="btn btn-orange sum-go" id="sendWa" type="button" disabled>Send to WhatsApp <span aria-hidden="true">→</span></button>
+        <p class="sum-code" id="sumCode"></p>
+        <p class="sum-fine">Final price stays the same if your files match what you picked. If they don't, we tell you before we start.</p>
+      </div>
+      <a class="sum-shopee" href="https://shopee.com.my/kastudioproduction" target="_blank" rel="noopener">Prefer Shopee buyer protection? Order there ↗</a>
+    </aside>
+  </section>
+
+  <!-- mobile sticky bar -->
+  <div class="mbar" id="mbar" hidden>
+    <div><small>Estimate</small><b id="mbarTotal">RM—</b></div>
+    <button class="btn btn-orange" id="mbarGo" type="button">Send to WhatsApp</button>
+  </div>
+
+  <!-- PRICE TABLE -->
+  <section class="p-section" id="all-prices">
+    <p class="tag"><span>₊</span> All prices at a glance</p>
+    <h2 class="p-h2">Every package, <span>one table.</span></h2>
+    <div class="table-wrap"><table class="ptable" id="ptable"></table></div>
+    <p class="p-note">Reels / TikTok edits: <b id="reelsLine"></b>. <a href="#" id="reelsWa">Order Reels on WhatsApp →</a></p>
+  </section>
+
+  <section class="p-section p-section--alt">
+    <p class="tag"><span>₊</span> What each package includes</p>
+    <h2 class="p-h2">Basic, Standard, <span>Premium.</span></h2>
+    <div class="incl" id="incl"></div>
+    <h3 class="p-h3">Extras</h3>
+    <ul class="extras" id="extras"></ul>
+  </section>
+
+  <section class="p-section">
+    <p class="tag"><span>₊</span> The fine print, in plain words</p>
+    <h2 class="p-h2">How it <span>works.</span></h2>
+    <div class="faq">
+      <details open><summary>What counts as one revision round?</summary><p>One list of changes, sent together after you watch the draft. Small changes count as a round: text, swapping the song, trimming, reordering clips. Big changes are quoted separately: a new concept, new footage after the draft, or a full re-edit. Revisions must be asked for within 14 days of the first draft.</p></details>
+      <details><summary>Will the price change after I send my files?</summary><p>No, if your files match what you picked (length, number of photos and clips, or hours of footage). If you send more, we tell you the new price before we start, using the extras rates on this page. Nothing is added without your OK.</p></details>
+      <details><summary>How do I pay?</summary><p>50% deposit to start. You get a watermarked draft to review. After your revisions, you pay the balance and we send the final file without watermark. You can also order through our Shopee shop for buyer protection (Shopee prices are slightly higher to cover platform fees).</p></details>
+      <details><summary>How long does it take?</summary><p>Basic 7 working days, Standard 5, Premium 3, counted from when we have your deposit and all your files. Rush delivery is available when we have a free slot.</p></details>
+      <details><summary>What about music?</summary><p>Royalty-free music is included. If you want a specific commercial song, tell us; licensed tracks cost extra, and some songs can't be used on social media without a licence.</p></details>
+      <details><summary>Longer gimmick or AI animation?</summary><p>Gimmick and AI animation prices cover up to 60 seconds. For longer pieces, send the details on WhatsApp and we'll quote, because the work grows with every scene.</p></details>
+      <details><summary>Do you shoot the video too?</summary><p>These packages are for editing your footage and photos. Tell us on WhatsApp if you need help with anything else.</p></details>
+    </div>
+  </section>
+
+  <section class="p-cta">
+    <h2>Not sure which one?<br><span>Just ask.</span></h2>
+    <p>Send us what you have and we'll point you to the right package.</p>
+    <a class="btn btn-dark" target="_blank" rel="noopener" data-wa="Hi KASTUDIOPRODUCTION, I'm not sure which video package fits my project. Here's what I have: ">Ask on WhatsApp <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+
+<footer class="foot foot--small">
+  <div class="foot-row">
+    <div class="foot-brand"><img src="assets/logo-192.png" alt="" width="44" height="44"><div><strong>KASTUDIOPRODUCTION</strong><span>Video editing · AI video & animation · Graphic design · 3D printing soon</span></div></div>
+    <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="index.html#reel">Video</a><a href="pricing.html">Pricing</a><a href="https://shopee.com.my/kastudioproduction" target="_blank" rel="noopener">Shopee</a><a target="_blank" rel="noopener" data-wa="Hi KASTUDIOPRODUCTION!">WhatsApp</a></nav>
+    <p class="foot-note">© <span class="yr">2026</span> KASTUDIOPRODUCTION</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="pricing-data.js"></script>
+<script src="pricing.js"></script>
+</body>
+</html>

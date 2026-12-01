@@ -313,3 +313,6 @@ h2 span{color:var(--muted-dark)}
   .hero-vid{transition:opacity .3s}
 }
 @media (max-width:1300px) and (min-width:601px){.svc-grid{grid-template-columns:1fr 1fr}}
+
+.order-card--price{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.order-card--price span,.order-card--price .oc-top,.order-card--price .oc-go{color:var(--ink)}
