@@ -1,240 +1,202 @@
 [
  {
-  "id": "yacht-art",
-  "title": "Custom Yacht Illustration",
-  "cat": "branding",
-  "w": 1400,
-  "h": 1120
+  "id": "dd-launch",
+  "title": "DigitalDesart identity",
+  "cat": "brand",
+  "campaign": "DigitalDesart",
+  "w": 1080,
+  "h": 1350
  },
  {
-  "id": "ayo-coffee",
-  "title": "Ayo Coffee \u2014 Free Coffee Event",
-  "cat": "events",
-  "w": 1120,
+  "id": "dd-bundle",
+  "title": "Planner bundle listing",
+  "cat": "digital",
+  "campaign": "DigitalDesart",
+  "w": 1400,
+  "h": 1050
+ },
+ {
+  "id": "dd-pin",
+  "title": "Pinterest product pin",
+  "cat": "digital",
+  "campaign": "DigitalDesart",
+  "w": 933,
   "h": 1400
  },
  {
-  "id": "mee-bandung",
-  "title": "Mee Bandung Wak Mail Menu",
-  "cat": "menus",
-  "w": 904,
-  "h": 1280
+  "id": "dd-wallart",
+  "title": "Wall-art mockup",
+  "cat": "digital",
+  "campaign": "DigitalDesart",
+  "w": 1400,
+  "h": 1050
  },
  {
-  "id": "waffle-menu",
-  "title": "Sue Station Waffle Menu",
-  "cat": "menus",
-  "w": 904,
-  "h": 1280
+  "id": "dd-series",
+  "title": "Wall-art series",
+  "cat": "digital",
+  "campaign": "DigitalDesart",
+  "w": 1400,
+  "h": 1050
  },
  {
-  "id": "drinks-menu",
-  "title": "Sue Station Drinks Menu",
-  "cat": "menus",
-  "w": 904,
-  "h": 1280
+  "id": "kk-songket",
+  "title": "Wedding invite \u2014 Songket",
+  "cat": "digital",
+  "campaign": "Kad Kahwin Digital",
+  "w": 780,
+  "h": 1014
  },
  {
-  "id": "satay",
-  "title": "Satay Cik Dyie Banner",
-  "cat": "menus",
-  "w": 1280,
-  "h": 853
+  "id": "kk-bunga",
+  "title": "Wedding invite \u2014 Bunga",
+  "cat": "digital",
+  "campaign": "Kad Kahwin Digital",
+  "w": 780,
+  "h": 1014
  },
  {
-  "id": "cendol",
-  "title": "Cendol Gedik Business Card",
-  "cat": "branding",
-  "w": 1004,
-  "h": 590
+  "id": "kk-minimal",
+  "title": "Wedding invite \u2014 Minimal",
+  "cat": "digital",
+  "campaign": "Kad Kahwin Digital",
+  "w": 780,
+  "h": 1014
+ },
+ {
+  "id": "char-boy",
+  "title": "Character sheet \u2014 Adam",
+  "cat": "brand",
+  "campaign": "Character design",
+  "w": 1400,
+  "h": 700
+ },
+ {
+  "id": "char-girl",
+  "title": "Character sheet \u2014 Aisyah",
+  "cat": "brand",
+  "campaign": "Character design",
+  "w": 1400,
+  "h": 700
+ },
+ {
+  "id": "char-kos",
+  "title": "Mascot sheet \u2014 KOS",
+  "cat": "brand",
+  "campaign": "Character design",
+  "w": 1400,
+  "h": 700
  },
  {
   "id": "turcomp",
-  "title": "Turcomp 2023 Logo",
-  "cat": "branding",
+  "title": "Turcomp 2023 logo",
+  "cat": "brand",
+  "campaign": "Logos & identity",
   "w": 1400,
   "h": 1400
  },
  {
   "id": "mna-homes",
-  "title": "MNA Homes Private Pool Logo",
-  "cat": "branding",
+  "title": "MNA Homes logo",
+  "cat": "brand",
+  "campaign": "Logos & identity",
   "w": 1400,
   "h": 1400
  },
  {
-  "id": "dapoq",
-  "title": "Dapoq Merecikz Sticker",
-  "cat": "branding",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "medal",
-  "title": "OMC Platinum Medal",
-  "cat": "branding",
+  "id": "omc-medal",
+  "title": "OMC Malaysia 2023 medal",
+  "cat": "brand",
+  "campaign": "Logos & identity",
   "w": 922,
   "h": 745
  },
  {
-  "id": "thank-you",
-  "title": "Thank-You Card",
-  "cat": "branding",
-  "w": 1152,
+  "id": "cendol",
+  "title": "Cendol Gedik business card",
+  "cat": "brand",
+  "campaign": "Logos & identity",
+  "w": 1004,
+  "h": 590
+ },
+ {
+  "id": "ayo-coffee",
+  "title": "Ayo Coffee event poster",
+  "cat": "posters",
+  "campaign": "Posters & social",
+  "w": 1120,
+  "h": 1400
+ },
+ {
+  "id": "chess",
+  "title": "Chess championship poster",
+  "cat": "posters",
+  "campaign": "Posters & social",
+  "w": 1080,
+  "h": 1080
+ },
+ {
+  "id": "golf",
+  "title": "Golf game day",
+  "cat": "posters",
+  "campaign": "Posters & social",
+  "w": 1280,
   "h": 1280
  },
  {
-  "id": "mulqeen",
-  "title": "Mulqeen Technology Cover",
-  "cat": "social",
-  "w": 1400,
-  "h": 789
+  "id": "maulidur",
+  "title": "Maulidur Rasul story",
+  "cat": "posters",
+  "campaign": "Posters & social",
+  "w": 1080,
+  "h": 1080
  },
  {
   "id": "poco",
-  "title": "POCO X4 Pro Promo",
-  "cat": "social",
+  "title": "Phone launch post",
+  "cat": "posters",
+  "campaign": "Posters & social",
   "w": 1400,
   "h": 1400
  },
  {
-  "id": "zura",
-  "title": "Zura CNY Product Promo",
-  "cat": "social",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "karaoke",
-  "title": "Jom Karaoke \u2014 Bigo Live",
-  "cat": "social",
-  "w": 1080,
-  "h": 1080
- },
- {
   "id": "zumba",
-  "title": "Merdeka Zumba",
-  "cat": "events",
+  "title": "Merdeka Zumba poster",
+  "cat": "posters",
+  "campaign": "Posters & social",
   "w": 1080,
   "h": 1350
  },
  {
-  "id": "chess",
-  "title": "Chess Championship",
-  "cat": "events",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "football",
-  "title": "Friendly Football Tour",
-  "cat": "events",
-  "w": 1280,
+  "id": "waffle-menu",
+  "title": "Sue Station waffle menu",
+  "cat": "menus",
+  "campaign": "Menus & print",
+  "w": 904,
   "h": 1280
  },
  {
-  "id": "golf",
-  "title": "Golf Game Day",
-  "cat": "events",
-  "w": 1280,
+  "id": "drinks-menu",
+  "title": "Sue Station drinks menu",
+  "cat": "menus",
+  "campaign": "Menus & print",
+  "w": 904,
   "h": 1280
  },
  {
-  "id": "ava-intake",
-  "title": "AVA Multimedia New Intake",
-  "cat": "events",
+  "id": "satay",
+  "title": "Satay Cik Dyie banner",
+  "cat": "menus",
+  "campaign": "Menus & print",
   "w": 1280,
   "h": 853
  },
  {
-  "id": "ava-orientation",
-  "title": "AVA Orientation",
-  "cat": "events",
-  "w": 1280,
-  "h": 720
- },
- {
-  "id": "memancing",
-  "title": "Fishing Festival Poster",
-  "cat": "events",
-  "w": 990,
-  "h": 1400
- },
- {
-  "id": "treasure",
-  "title": "Treasure Hunt",
-  "cat": "events",
-  "w": 1400,
-  "h": 969
- },
- {
-  "id": "trip",
-  "title": "5D4N Holiday Package",
-  "cat": "posters",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "asb",
-  "title": "ASB Financing Flyer",
-  "cat": "posters",
-  "w": 1280,
-  "h": 1280
- },
- {
-  "id": "tuition",
-  "title": "Home Tuition Flyer",
-  "cat": "posters",
-  "w": 960,
-  "h": 1280
- },
- {
-  "id": "internship",
-  "title": "Paid Internship Poster",
-  "cat": "posters",
-  "w": 400,
-  "h": 566
- },
- {
-  "id": "book",
-  "title": "Book Cover",
-  "cat": "posters",
+  "id": "book-cover",
+  "title": "Book cover",
+  "cat": "menus",
+  "campaign": "Menus & print",
   "w": 853,
   "h": 1280
- },
- {
-  "id": "israk",
-  "title": "Israk Mikraj Greeting",
-  "cat": "social",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "nuzul",
-  "title": "Nuzul Quran Greeting",
-  "cat": "social",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "usb",
-  "title": "Beware of USB Drives",
-  "cat": "infographics",
-  "w": 905,
-  "h": 1280
- },
- {
-  "id": "jata",
-  "title": "Jata Negara Infographic",
-  "cat": "infographics",
-  "w": 1080,
-  "h": 1080
- },
- {
-  "id": "healthy",
-  "title": "Health Awareness Bunting",
-  "cat": "infographics",
-  "w": 847,
-  "h": 1400
  }
 ]

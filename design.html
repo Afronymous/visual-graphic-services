@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Design work — KASTUDIOPRODUCTION</title>
+<meta name="description" content="Graphic design by KASTUDIOPRODUCTION: logos and identity, posters and social media, menus and print, character design, digital wedding invitations and printable products.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="Design work — KASTUDIOPRODUCTION">
+<meta property="og:description" content="Logos, posters, menus, character design and digital products, designed in-house in Malaysia.">
+<meta property="og:image" content="assets/work/dd-launch.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="design-page">
+<a class="skip" href="#campaigns">Skip to work</a>
+
+<header class="nav solid">
+  <a class="brand" href="index.html" aria-label="KASTUDIOPRODUCTION home"><img src="assets/logo-192.png" alt="" width="36" height="36"><span>KASTUDIO<small>PRODUCTION</small></span></a>
+  <nav id="menu" aria-label="Main">
+    <a href="index.html#films">Films</a><a href="design.html" aria-current="page">Design</a><a href="index.html#services">Services</a><a href="pricing.html">Pricing</a><a href="index.html#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="index.html#contact">Get a quote</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="top">
+  <section class="d-hero">
+    <p class="eyebrow">Graphic design · KASTUDIOPRODUCTION</p>
+    <h1>Design <em>work.</em></h1>
+    <p class="d-lead">Logos, posters, menus, characters and digital products, designed in-house. Each piece below was made for a real client or one of our own brands.</p>
+    <nav class="d-jump" id="jump" aria-label="Design categories"></nav>
+  </section>
+
+  <div id="campaigns" class="d-list"></div>
+
+  <section class="d-cta">
+    <h2>Need something <em>designed?</em></h2>
+    <p>Tell us what it is, the size and your deadline. Designs are quoted per project.</p>
+    <div class="hero-actions">
+      <a class="btn btn-orange" target="_blank" rel="noopener" data-wa="Hi KASTUDIOPRODUCTION, I'd like a quote for a design.">Ask on WhatsApp <span aria-hidden="true">→</span></a>
+      <a class="btn btn-line-dark" href="index.html#contact">Send a brief</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <div class="foot-brand"><img src="assets/logo-192.png" alt="" width="40" height="40"><div><strong>KASTUDIOPRODUCTION</strong><span>Video editing · Graphic design · Malaysia</span></div></div>
+    <nav class="foot-links" aria-label="Footer"><a href="index.html">Home</a><a href="index.html#films">Films</a><a href="pricing.html">Pricing</a><a href="https://shopee.com.my/kastudioproduction" target="_blank" rel="noopener">Shopee</a><a target="_blank" rel="noopener" data-wa="Hi KASTUDIOPRODUCTION!">WhatsApp</a></nav>
+    <p class="foot-note">© <span class="yr">2026</span> KASTUDIOPRODUCTION</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project viewer" hidden>
+  <button class="lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Previous">←</button>
+  <button class="lb-nav lb-next" type="button" aria-label="Next">→</button>
+  <figure class="lb-fig">
+    <div class="lb-media"></div>
+    <figcaption><small class="lb-cat"></small><b class="lb-title"></b><a class="lb-full" target="_blank" rel="noopener">Watch the full project ↗</a></figcaption>
+  </figure>
+</div>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

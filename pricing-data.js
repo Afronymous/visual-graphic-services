@@ -11,11 +11,11 @@ window.KA_PRICING = {
   // material: unit "items" = photos/clips, "hours" = raw footage. null = no material limit.
   // extraMinute: RM per extra minute, or null = longer videos are quoted on WhatsApp.
   groups: [
-    { id: "montage", code: "MONTAGE", name: "Montage & event", sample: "merdeka",
+    { id: "montage", code: "MONTAGE", name: "Montage & event", sample: "asia-pacific",
       types: ["Montage", "Raya", "Family day", "Farewell", "Retirement", "Award ceremony", "Event recap"],
       baseMin: 5, extraMinute: 25, material: { unit: "items", limit: 150 },
       price: { basic: 120, standard: 180, premium: 280 } },
-    { id: "presentation", code: "PRESENT", name: "Presentation & explainer", sample: "pidato",
+    { id: "presentation", code: "PRESENT", name: "Presentation & explainer", sample: "exco-intro",
       types: ["Presentation", "Speech / pidato", "Assignment", "Educational", "Teaching video"],
       baseMin: 5, baseMinFor: { "Speech / pidato": 10 }, extraMinute: 25, material: { unit: "items", limit: 100 },
       price: { basic: 100, standard: 150, premium: 220 } },
@@ -23,7 +23,7 @@ window.KA_PRICING = {
       types: ["Gimmick", "Teaser", "Countdown", "Launch", "Opening intro"],
       baseMin: 1, extraMinute: null, material: null,
       price: { basic: 100, standard: 150, premium: 250 } },
-    { id: "corporate", code: "CORP", name: "Corporate & project", sample: "water",
+    { id: "corporate", code: "CORP", name: "Corporate & project", sample: "tnb-stomp",
       types: ["Company profile", "FYP / project video", "Safety briefing", "Product video"],
       baseMin: 5, extraMinute: 25, material: { unit: "hours", limit: 1 },
       price: { basic: 180, standard: 260, premium: 380 } },
@@ -35,7 +35,7 @@ window.KA_PRICING = {
       types: ["Narrative", "Storytelling", "Short film", "Documentary"],
       baseMin: 5, extraMinute: 25, material: { unit: "hours", limit: 2 },
       price: { basic: 220, standard: 320, premium: 480 } },
-    { id: "ai", code: "AIANIM", name: "AI animation", sample: "evangeline",
+    { id: "ai", code: "AIANIM", name: "AI animation", sample: "naqiu-ai",
       types: ["AI animated story", "AI explainer", "AI visuals"],
       baseMin: 1, extraMinute: null, material: null,
       price: { basic: 180, standard: 280, premium: 450 } }
