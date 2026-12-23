@@ -149,6 +149,7 @@
     app.innerHTML = `<section class="wrap">
       <div class="head"><h1>Invoices &amp; quotations</h1><div class="row"><a class="btn line" href="#edit/quote">New quotation</a><a class="btn main" href="#edit/invoice">New invoice</a></div></div>
       <dl class="stats"><div><dt>Still to collect</dt><dd>${rm(owed)}</dd></div><div><dt>Received this month</dt><dd>${rm(got)}</dd></div><div><dt>Quotations waiting</dt><dd>${waiting}</dd></div></dl>
+      ${location.hostname === 'afronymous.github.io' ? '<p class="tip"><b>This page has moved to <a href="https://kaonestudio.com/invoice">kaonestudio.com/invoice</a>.</b> If you have records here, download a backup below, then restore it on the new page.</p>' : ''}
       ${db.settings.accNo || db.settings.qr ? '' : '<p class="tip">Your bank details are empty, so invoices won\'t say where to pay. <a href="#settings">Add them once in My details</a>.</p>'}
       <div class="tools"><input id="find" type="search" aria-label="Search" placeholder="Search name, phone, project or number" value="${esc(find)}">
       <select id="filter" aria-label="Show">${[['all', 'Everything'], ['invoice', 'Invoices'], ['quote', 'Quotations'], ['open', 'Not fully paid'], ['paid', 'Paid']].map(([v, l]) => `<option value="${v}"${v === filter ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
