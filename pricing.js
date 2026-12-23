@@ -21,7 +21,7 @@
   /* ---------- state ---------- */
   const S = { group: null, type: null, tier: 'standard', minutes: 5, material: 0, addons: {}, rush: false, videos: 1 };
   const G = () => P.groups.find(g => g.id === S.group);
-  const baseMin = () => { const g = G(); return (g.baseMinFor && g.baseMinFor[S.type]) || g.baseMin; };
+  const baseMin = () => window.KA_QUOTE.baseMin(G(), S.type);
   const busy = P.slots === 'busy';
 
   /* ---------- slot status ---------- */
@@ -133,30 +133,8 @@
   }
   $('#rush').addEventListener('change', e => { S.rush = e.target.checked; update(); });
 
-  /* ---------- price maths ---------- */
-  function quote() {
-    const g = G(), t = P.tiers[S.tier], lines = [];
-    const base = g.price[S.tier];
-    lines.push([`${g.name}, ${t.name}`, base]);
-    const bm = baseMin();
-    if (g.extraMinute && S.minutes > bm) lines.push([`+${S.minutes - bm} extra min`, (S.minutes - bm) * g.extraMinute]);
-    if (g.material && S.material > g.material.limit) {
-      const per = g.material.unit === 'items' ? P.materialStep.items : P.materialStep.hours;
-      const steps = Math.ceil((S.material - g.material.limit) / per);
-      lines.push([g.material.unit === 'items' ? `Extra material (${S.material - g.material.limit} photos/clips)` : `Extra footage (${S.material - g.material.limit} h)`, steps * P.materialStep.price]);
-    }
-    P.addons.forEach(a => {
-      const n = S.addons[a.id] || 0;
-      if (n && !(a.includedIn && a.includedIn.includes(S.tier))) lines.push([a.qty && n > 1 ? `${a.name} ×${n}` : a.name, a.price * n]);
-    });
-    let per = lines.reduce((s, l) => s + l[1], 0);
-    if (S.rush && !busy) { const r = Math.round(per * P.rushPct / 100); lines.push([`Rush delivery (+${P.rushPct}%)`, r]); per += r; }
-    let total = per * S.videos;
-    const extra = [];
-    if (S.videos > 1) extra.push([`× ${S.videos} videos`, null]);
-    if (S.videos >= P.bundle.minVideos) { const d = Math.round(total * P.bundle.pct / 100); extra.push([`Bundle discount (${P.bundle.pct}%)`, -d]); total -= d; }
-    return { lines, extra, per, total, deposit: Math.ceil(total * P.depositPct / 100) };
-  }
+  /* ---------- price maths (shared with invoice.html, see quote.js) ---------- */
+  const quote = () => window.KA_QUOTE.quote(P, { ...S, rush: S.rush && !busy });
 
   /* ---------- summary ---------- */
   const totalEl = $('#sumTotal'), subEl = $('#sumSub'), linesEl = $('#sumLines'), depEl = $('#sumDep'), codeEl = $('#sumCode'),
